@@ -1,0 +1,35 @@
+{
+  "validLogin": {
+    "validUserName": "admin",
+    "validPassword": "pass123"
+  },
+  "invalidLogin": {
+    "invalidUserName": "adsfsdf",
+    "invalidPassword": "asfasdas"
+  },
+  "patientNames": [
+    {
+      "patient1": "FirstNov5 LastNov5"
+    },
+    {
+      "patient2": "TestFirst TestLast"
+    },
+    {
+      "patient3": "SS Ram 123312"
+    },
+    {
+      "patient4": "firstnov5 lastnov5"
+    },
+    {
+      "patient5": "develuion Royae"
+    }
+  ],
+  "dateRange": [
+    {
+      "fromDate": "01-01-2020"
+    },
+    {
+      "toDate": "11-11-2024"
+    }
+  ]
+}
